@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "fetchmail-6.5.2.tar.xz",
+      "gost12": "a79ef3274514e4b8105ad5ad80eb284a08f1c20cabc95eecdf3ed24e04a660f2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "fetchmail-6.5.2.tar.xz",
+      "remote_url": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz",
+      "sha256": "8fd0477408620ae382c1d0ef83d8946a95e5be0c2e582dd4ebe55cba513a45fe",
+      "size": 1110968,
+      "token": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz",
+      "wanted": "fetchmail-6.5.2.tar.xz"
+    },
+    {
+      "dst_name": "fetchmail-6.5.2.tar.xz.asc",
+      "gost12": "a4117643d715af606bf13506b0fc8104d06b23f92e62dd89764ff4c057fe176a",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "fetchmail-6.5.2.tar.xz.asc",
+      "remote_url": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz.asc",
+      "sha256": "e15412996c11375d385f7837e1634534810edb185b91b5fd5d0f8a86b08ab1f9",
+      "size": 833,
+      "token": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz.asc",
+      "wanted": "fetchmail-6.5.2.tar.xz.asc"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "fetchmail",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "6.5.2-1",
+    "name": "fetchmail",
+    "release": "1",
+    "version": "6.5.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "fetchmail.spec",
+    "gost12": "5c3584b72db2044c7e612d251c96d75ec0249ec47c94f3299ded83b824602055",
+    "preprocessed_sha256": "e5da2fb1a9e5efec2e2b3aea9cb7b5788730b1515852e15ea068b5885c27c521",
+    "sha256": "164cca44314d635c1111ee02b042f9d57f4e582a4111c27e40618a16ad086ec7"
+  }
+}

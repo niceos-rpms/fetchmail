@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.fetchmail.info/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "fetchmail",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fetchmail"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "164cca44314d635c1111ee02b042f9d57f4e582a4111c27e40618a16ad086ec7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6d2fcb7805a43e5f68b24349cc8a4dc8864900ae7f9042e937ee3579439a88dd"
+        }
+      ],
+      "purl": "pkg:rpm/fetchmail@6.5.2-1",
+      "type": "library",
+      "version": "6.5.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8fd0477408620ae382c1d0ef83d8946a95e5be0c2e582dd4ebe55cba513a45fe"
+        }
+      ],
+      "name": "fetchmail-6.5.2.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fetchmail-6.5.2.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e15412996c11375d385f7837e1634534810edb185b91b5fd5d0f8a86b08ab1f9"
+        }
+      ],
+      "name": "fetchmail-6.5.2.tar.xz.asc",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz.asc"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fetchmail-6.5.2.tar.xz.asc"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.fetchmail.info/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "fetchmail",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fetchmail"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "6.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "164cca44314d635c1111ee02b042f9d57f4e582a4111c27e40618a16ad086ec7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6d2fcb7805a43e5f68b24349cc8a4dc8864900ae7f9042e937ee3579439a88dd"
+        }
+      ],
+      "purl": "pkg:rpm/fetchmail@6.5.2-1",
+      "type": "library",
+      "version": "6.5.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,112 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:fetchmail:fetchmail:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "gettext-devel",
+      "krb5-devel",
+      "make",
+      "openssl-devel",
+      "python3-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/fetchmail@6.5.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "6d2fcb7805a43e5f68b24349cc8a4dc8864900ae7f9042e937ee3579439a88dd",
+  "metadata_format": 2,
+  "package_dir": "fetchmail",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/fetchmail.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "fetchmail-6.5.2.tar.xz",
+        "gost12": "a79ef3274514e4b8105ad5ad80eb284a08f1c20cabc95eecdf3ed24e04a660f2",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "fetchmail-6.5.2.tar.xz",
+        "remote_url": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz",
+        "sha256": "8fd0477408620ae382c1d0ef83d8946a95e5be0c2e582dd4ebe55cba513a45fe",
+        "size": 1110968,
+        "token": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz",
+        "wanted": "fetchmail-6.5.2.tar.xz"
+      },
+      {
+        "dst_name": "fetchmail-6.5.2.tar.xz.asc",
+        "gost12": "a4117643d715af606bf13506b0fc8104d06b23f92e62dd89764ff4c057fe176a",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "fetchmail-6.5.2.tar.xz.asc",
+        "remote_url": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz.asc",
+        "sha256": "e15412996c11375d385f7837e1634534810edb185b91b5fd5d0f8a86b08ab1f9",
+        "size": 833,
+        "token": "http://downloads.sourceforge.net/fetchmail/fetchmail-6.5.2.tar.xz.asc",
+        "wanted": "fetchmail-6.5.2.tar.xz.asc"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.5.2-1",
+    "gost12": "5c3584b72db2044c7e612d251c96d75ec0249ec47c94f3299ded83b824602055",
+    "license": "GPL-2.0-or-later AND LicenseRef-Fedora-Public-Domain",
+    "name_tag": "fetchmail",
+    "preprocessed_sha256": "e5da2fb1a9e5efec2e2b3aea9cb7b5788730b1515852e15ea068b5885c27c521",
+    "release": "1",
+    "sha256": "164cca44314d635c1111ee02b042f9d57f4e582a4111c27e40618a16ad086ec7",
+    "summary": "Mail retrieval utility for remote mailboxes",
+    "url": "http://www.fetchmail.info/",
+    "version": "6.5.2"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "www.fetchmail.info"
+    ]
+  }
+}
